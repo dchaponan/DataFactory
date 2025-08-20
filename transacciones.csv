@@ -1,0 +1,11 @@
+﻿id_compra,id_cliente,producto,cantidad,precio_unitario,fecha_compra
+101,1,Laptop,1,3200,2023-02-02
+102,2,Mouse,2,75,2023-02-25
+103,3,Teclado,1,120,2023-03-10
+104,4,Monitor,2,850,2023-04-15
+105,5,Silla Gamer,1,950,2023-04-20
+106,6,Auriculares,3,200,2023-05-09
+107,7,Escritorio,1,1500,2023-06-12
+108,8,Laptop,1,3100,2023-07-05
+109,9,Mouse,1,80,2023-07-23
+110,10,Impresora,1,600,2023-08-18
